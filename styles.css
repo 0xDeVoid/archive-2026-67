@@ -1958,73 +1958,497 @@ body {
   }
 }
 
-/* Responsive */
+/* Mobile / Phone Stories Layout */
 @media (max-width: 860px) {
   .hud-top {
-    padding: 14px 16px;
-    gap: 10px;
+    padding: 10px 12px;
+    gap: 8px;
     grid-template-columns: auto 1fr auto;
   }
 
+  .hud-brand {
+    font-size: 10px;
+    gap: 6px;
+  }
+
   .hud-brand span.hide-sm,
-  .hud-hint {
-    display: none;
-  }
-
-  .slide {
-    padding: 20px 18px 20px;
-    justify-content: flex-start;
-  }
-
-  .cover-grid,
-  .peak-grid,
-  .media-heroes-grid,
-  .lexicon-grid,
-  .dossier-card {
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
-
-  .cover-glyph,
+  .hud-hint,
+  .hud-btn,
   .reticle,
   .nbg-coord,
   .nbg-ruler {
     display: none;
   }
 
-  .kpi-grid,
-  .awards-grid {
+  .hud-meta {
+    font-size: 10px;
+    gap: 8px;
+  }
+
+  .progress-rail {
+    gap: 3px;
+  }
+
+  .ticker {
+    height: 22px;
+  }
+
+  .ticker-track {
+    font-size: 9px;
+    gap: 18px;
+  }
+
+  .slide {
+    padding: 14px 12px 16px;
+    justify-content: flex-start;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .slide-inner {
+    max-width: 100%;
+  }
+
+  .kicker {
+    font-size: 9px;
+    letter-spacing: 0.14em;
+    margin-bottom: 6px;
+  }
+
+  .title-xl {
+    font-size: clamp(34px, 11vw, 52px);
+    line-height: 0.96;
+  }
+
+  .title-lg {
+    font-size: clamp(20px, 6vw, 28px);
+    margin-bottom: 12px;
+  }
+
+  /* Cover mobile: show compact orbital logo above title */
+  .cover-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    align-items: center;
+  }
+
+  .cover-glyph {
+    order: -1;
+    width: 132px;
+    height: 132px;
+    justify-self: start;
+  }
+
+  .cover-glyph::before {
+    inset: 11px;
+  }
+
+  .glyph-sweep {
+    inset: 22px;
+  }
+
+  .glyph-ring-inner {
+    inset: 30px;
+  }
+
+  .glyph-dot-orbit {
+    inset: 11px;
+  }
+
+  .cover-logo {
+    width: 72px;
+    height: 72px;
+  }
+
+  .cover-sub {
+    margin-top: 12px;
+    font-size: 10px;
+    line-height: 1.5;
+  }
+
+  .cover-stats-strip {
+    margin-top: 20px;
+    padding-top: 14px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 16px;
+  }
+
+  .strip-item .val {
+    font-size: 14px;
+  }
+
+  .cta-btn {
+    margin-top: 18px;
+    width: 100%;
+    justify-content: center;
+    padding: 13px 18px;
+    font-size: 11px;
+  }
+
+  /* KPI Grid: crisp 2x3 on phone */
+  .kpi-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .kpi-card {
+    padding: 14px 12px 12px;
+  }
+
+  .kpi-code {
+    font-size: 8px;
+    margin-bottom: 8px;
+  }
+
+  .kpi-num {
+    font-size: clamp(20px, 6vw, 26px);
+  }
+
+  .kpi-label {
+    font-size: 10px;
+    margin-top: 6px;
+    line-height: 1.3;
+  }
+
+  /* Leaderboard: compact 6 rows fit one screen */
+  .board {
+    gap: 7px;
   }
 
   .board-row {
-    grid-template-columns: 32px 1fr 90px;
-    gap: 10px;
-    padding: 12px;
+    grid-template-columns: 24px 1fr auto;
+    gap: 6px 10px;
+    padding: 9px 10px;
+  }
+
+  .board-rank {
+    font-size: 11px;
+  }
+
+  .board-name {
+    font-size: 12px;
+  }
+
+  .board-nick {
+    font-size: 8px;
+    margin-top: 1px;
+  }
+
+  .board-val .count {
+    font-size: 12px;
+  }
+
+  .board-val .pct {
+    font-size: 8px;
   }
 
   .board-row .bar-track {
     grid-column: 1 / -1;
     order: 4;
+    height: 6px;
   }
 
+  /* Awards: crisp 2x3 on phone */
+  .awards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .award-card {
+    padding: 12px 10px;
+    min-height: 118px;
+  }
+
+  .award-head {
+    font-size: 8px;
+  }
+
+  .award-title {
+    font-size: 11px;
+    margin-top: 6px;
+    line-height: 1.2;
+  }
+
+  .award-sub {
+    font-size: 9px;
+    line-height: 1.25;
+  }
+
+  .award-foot {
+    margin-top: 10px;
+    padding-top: 8px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+
+  .award-winner {
+    font-size: 10px;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .award-metric {
+    text-align: left;
+    display: flex;
+    align-items: baseline;
+    gap: 5px;
+  }
+
+  .award-metric strong {
+    font-size: 13px;
+  }
+
+  .award-metric span {
+    font-size: 8px;
+  }
+
+  /* Charts */
+  .charts-stack {
+    gap: 10px;
+  }
+
+  .chart-panel {
+    padding: 12px 10px 10px;
+  }
+
+  .chart-title-row {
+    font-size: 9px;
+    margin-bottom: 10px;
+    gap: 6px;
+  }
+
+  .chart-bars {
+    gap: 4px;
+    height: 105px;
+  }
+
+  .chart-bars.hourly {
+    gap: 2px;
+    height: 82px;
+  }
+
+  .cbar-label {
+    font-size: 7px;
+  }
+
+  /* Peak Day */
+  .peak-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .peak-hero {
+    padding: 18px 14px;
+  }
+
+  .peak-date {
+    font-size: clamp(24px, 7.5vw, 34px);
+  }
+
+  .peak-count {
+    margin-top: 10px;
+    font-size: 11px;
+  }
+
+  .peak-note {
+    margin-top: 14px;
+    padding-top: 12px;
+    font-size: 12px;
+  }
+
+  .peak-side {
+    padding: 14px;
+    gap: 8px;
+  }
+
+  .peak-row {
+    padding: 9px 10px;
+    font-size: 11px;
+  }
+
+  /* Duo & Specials */
   .duo-grid {
     grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .spec-card {
+    padding: 16px 14px;
+    min-height: 110px;
   }
 
   .spec-card.wide {
     grid-column: span 1;
   }
 
-  .hud-bottom {
-    padding: 12px 16px;
+  .duo-pair {
+    font-size: clamp(18px, 5.5vw, 24px);
+    gap: 8px;
   }
-}
 
-@media (max-width: 520px) {
-  .kpi-grid,
-  .awards-grid,
-  .dossier-specs {
+  .duo-link {
+    width: 36px;
+  }
+
+  .spec-big {
+    font-size: clamp(20px, 5.8vw, 26px);
+  }
+
+  .spec-detail {
+    font-size: 10px;
+  }
+
+  /* Sticker & GIF Slide: both fit cleanly on one phone screen */
+  .media-heroes-grid {
     grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .media-showcase-card {
+    padding: 12px;
+  }
+
+  .media-stage-box {
+    height: clamp(140px, 23vh, 185px);
+    padding: 8px;
+  }
+
+  .media-showcase-foot {
+    margin-top: 10px;
+  }
+
+  .sticker-count {
+    font-size: 18px;
+  }
+
+  .sticker-meta {
+    font-size: 10px;
+    margin-top: 2px;
+  }
+
+  /* Lexicon & Reactions */
+  .lexicon-grid,
+  .sub-panels-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .chip-grid {
+    gap: 6px;
+  }
+
+  .word-chip {
+    padding: 6px 9px;
+    font-size: 10px;
+    gap: 6px;
+  }
+
+  .emoji-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+  }
+
+  .emoji-tile {
+    padding: 7px 6px;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .emoji-tile .em {
+    font-size: 18px;
+  }
+
+  .emoji-tile .ec {
+    font-size: 9px;
+  }
+
+  .premium-emoji-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .ce-tile {
+    padding: 7px 8px;
+    gap: 4px;
+  }
+
+  .ce-media {
+    width: 24px;
+    height: 24px;
+  }
+
+  /* Member Dossier: compact card + 2x3 grid fits one phone screen */
+  .dossier-card {
+    grid-template-columns: 1fr;
+    padding: 18px 14px;
+    gap: 16px;
+  }
+
+  .dossier-orbit {
+    width: 140px;
+    height: 140px;
+    right: -46px;
+    top: -46px;
+  }
+
+  .dossier-rank {
+    font-size: 10px;
+    margin-bottom: 6px;
+  }
+
+  .dossier-name {
+    font-size: clamp(22px, 7vw, 32px);
+    word-break: break-word;
+  }
+
+  .dossier-nick {
+    margin-top: 10px;
+    padding: 8px 12px;
+    font-size: clamp(12px, 3.8vw, 16px);
+  }
+
+  .dossier-specs {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 7px;
+  }
+
+  .dspec {
+    padding: 10px 10px;
+  }
+
+  .dspec .dl {
+    font-size: 8px;
+    margin-bottom: 4px;
+  }
+
+  .dspec .dv {
+    font-size: 13px;
+  }
+
+  .ce-inline {
+    width: 18px;
+    height: 18px;
+  }
+
+  /* Bottom thumb-friendly navigation */
+  .hud-bottom {
+    padding: 10px 12px calc(10px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .nav-controls {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .nav-btn {
+    padding: 11px 12px;
+    font-size: 11px;
+    text-align: center;
   }
 }

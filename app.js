@@ -456,7 +456,7 @@
             <div class="kicker" style="margin-bottom:8px">ГЛАВНЫЙ ДУЭТ // ЧАЩЕ ВСЕГО ОТВЕЧАЛИ ДРУГ ДРУГУ</div>
             <div class="duo-pair">
               <span>${esc(displayName(a))}</span>
-              <span class="duo-link" aria-hidden="true"><span class="duo-link-line"></span></span>
+              <span class="duo-arrow accent-red">⇄</span>
               <span>${esc(displayName(b))}</span>
             </div>
             <div class="spec-detail">${fmt.format(data.duo.replies)} взаимных реплаев за год</div>

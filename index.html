@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Итоги 2026 // Nothing Edition</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css?v=20261225-adapt" />
+  </head>
+  <body>
+    <canvas id="ambientCanvas" class="ambient-canvas" aria-hidden="true"></canvas>
+    <div class="bg-dots"></div>
+    <div class="bg-scan"></div>
+
+    <!-- Nothing OS iconic background layer -->
+    <div class="nothing-bg" aria-hidden="true">
+      <div class="nbg-watermark">2026</div>
+      <div class="nbg-dotblock nbg-dotblock-tr"></div>
+      <div class="nbg-dotblock nbg-dotblock-bl"></div>
+      <div class="nbg-coord nbg-coord-tl">GRID // 24×24<br />SYS.ARCHIVE.26</div>
+      <div class="nbg-coord nbg-coord-br">GLYPH.MATRIX.06<br />SIGNAL: NOMINAL</div>
+
+      <svg class="nbg-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+        <!-- Giant faint Nothing-style rings -->
+        <g class="nbg-ring-group" transform="translate(1160 220)">
+          <circle r="290" class="nbg-line-dash" />
+          <circle r="210" class="nbg-line-thin" />
+          <circle r="130" class="nbg-line-dash-fast" />
+          <line x1="-320" y1="0" x2="320" y2="0" class="nbg-line-faint" />
+          <line x1="0" y1="-320" x2="0" y2="320" class="nbg-line-faint" />
+          <circle r="5" cx="290" cy="0" class="nbg-red-dot" />
+        </g>
+
+        <g class="nbg-ring-group-slow" transform="translate(210 740)">
+          <circle r="260" class="nbg-line-thin" />
+          <circle r="185" class="nbg-line-dash" />
+          <line x1="-280" y1="0" x2="280" y2="0" class="nbg-line-faint" />
+          <line x1="0" y1="-280" x2="0" y2="280" class="nbg-line-faint" />
+          <circle r="4" cx="0" cy="-185" class="nbg-white-dot" />
+        </g>
+
+        <!-- Glyph-inspired glowing light segments (Phone back motif) -->
+        <g class="nbg-glyphs">
+          <path d="M 110 175 L 250 175 L 285 210" class="nbg-glyph g1" />
+          <path d="M 110 205 L 210 205" class="nbg-glyph-red g2" />
+          <path d="M 1295 620 L 1165 620 L 1125 660 L 1125 760" class="nbg-glyph g3" />
+          <path d="M 1340 650 L 1220 650" class="nbg-glyph-red g4" />
+          <path d="M 560 835 L 880 835" class="nbg-glyph g5" />
+          <path d="M 590 74 L 740 74" class="nbg-glyph g6" />
+          <circle cx="285" cy="210" r="3.5" class="nbg-white-dot" />
+          <circle cx="1125" cy="760" r="3.5" class="nbg-white-dot" />
+        </g>
+
+        <!-- PCB / architectural guide lines -->
+        <path d="M 0 450 L 180 450 L 220 410 L 340 410" class="nbg-line-faint" />
+        <path d="M 1440 380 L 1280 380 L 1240 420 L 1110 420" class="nbg-line-faint" />
+        <path d="M 420 0 L 420 110 L 460 150" class="nbg-line-faint" />
+        <path d="M 1020 900 L 1020 790 L 980 750" class="nbg-line-faint" />
+      </svg>
+
+      <!-- Side ruler ticks -->
+      <div class="nbg-ruler nbg-ruler-left"></div>
+      <div class="nbg-ruler nbg-ruler-right"></div>
+    </div>
+
+    <div class="reticle reticle-tl" aria-hidden="true"></div>
+    <div class="reticle reticle-br" aria-hidden="true"></div>
+
+    <div class="app">
+      <header class="hud-top">
+        <div class="hud-brand">
+          <span class="rec-dot"></span>
+          <span class="hud-spinner" aria-hidden="true">+</span>
+          <span>REC · 2026</span>
+          <span class="hide-sm muted">// ARCHIVE</span>
+          <span class="demo-badge" id="demoBadge">DEMO</span>
+        </div>
+
+        <div class="progress-rail" id="progressRail"></div>
+
+        <div class="hud-meta">
+          <span class="hud-clock hide-sm" id="hudClock">00:00:00</span>
+          <span id="slideCounter">01 / 01</span>
+          <button class="hud-btn" id="fsBtn" type="button">FULL</button>
+        </div>
+      </header>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track" id="tickerTrack"></div>
+      </div>
+
+      <main class="stage" id="stage"></main>
+
+      <footer class="hud-bottom">
+        <div class="hud-hint">← / → ИЛИ ПРОБЕЛ ДЛЯ ПЕРЕКЛЮЧЕНИЯ</div>
+        <div class="nav-controls">
+          <button class="nav-btn" id="prevBtn" type="button">← НАЗАД</button>
+          <button class="nav-btn" id="nextBtn" type="button">ДАЛЕЕ →</button>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./data.js?v=20261225-bignick"></script>
+    <script src="./custom.js?v=20261225-bignick"></script>
+    <script src="./app.js?v=20261225-bignick"></script>
+  </body>
+</html>

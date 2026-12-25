@@ -1,0 +1,4 @@
+parse_chat.py
+__pycache__/
+*.pyc
+result.json

@@ -392,12 +392,12 @@ window.WRAPPED_DATA = {
     },
     {
       "code": "AWARD-06",
-      "title": "Магнит ответов",
-      "subtitle": "Больше всех полученных реплаев",
-      "memberId": "user2134561992",
-      "name": "DeVoid⌀",
-      "value": "3733",
-      "detail": "ответов на сообщения"
+      "title": "Куратор ленты",
+      "subtitle": "Самая высокая доля пересланных постов",
+      "memberId": "user1409470172",
+      "name": "Любимая",
+      "value": "5.8%",
+      "detail": "184 пересылки"
     }
   ],
   "members": [

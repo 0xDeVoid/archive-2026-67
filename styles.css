@@ -1972,6 +1972,7 @@ body {
   }
 
   .hud-brand span.hide-sm,
+  .hud-clock,
   .hud-hint,
   .hud-btn,
   .reticle,
@@ -1999,8 +2000,8 @@ body {
   }
 
   .slide {
-    padding: 14px 12px 16px;
-    justify-content: flex-start;
+    padding: 18px 14px;
+    justify-content: center;
     -webkit-overflow-scrolling: touch;
   }
 
@@ -2024,65 +2025,74 @@ body {
     margin-bottom: 12px;
   }
 
-  /* Cover mobile: show compact orbital logo above title */
+  /* Cover mobile: centered orbital logo + balanced hero */
   .cover-grid {
     grid-template-columns: 1fr;
-    gap: 16px;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .cover-grid > div:first-child {
+    display: flex;
+    flex-direction: column;
     align-items: center;
   }
 
   .cover-glyph {
     order: -1;
-    width: 132px;
-    height: 132px;
-    justify-self: start;
+    width: 172px;
+    height: 172px;
+    justify-self: center;
   }
 
   .cover-glyph::before {
-    inset: 11px;
+    inset: 14px;
   }
 
   .glyph-sweep {
-    inset: 22px;
+    inset: 28px;
   }
 
   .glyph-ring-inner {
-    inset: 30px;
+    inset: 38px;
   }
 
   .glyph-dot-orbit {
-    inset: 11px;
+    inset: 14px;
   }
 
   .cover-logo {
-    width: 72px;
-    height: 72px;
+    width: 96px;
+    height: 96px;
   }
 
   .cover-sub {
-    margin-top: 12px;
-    font-size: 10px;
-    line-height: 1.5;
+    margin-top: 14px;
+    font-size: 11px;
+    line-height: 1.6;
   }
 
   .cover-stats-strip {
-    margin-top: 20px;
-    padding-top: 14px;
+    margin-top: 24px;
+    padding-top: 18px;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 12px 16px;
+    gap: 16px;
+    text-align: center;
   }
 
   .strip-item .val {
-    font-size: 14px;
+    font-size: 16px;
   }
 
   .cta-btn {
-    margin-top: 18px;
+    margin-top: 22px;
     width: 100%;
+    max-width: 320px;
     justify-content: center;
-    padding: 13px 18px;
-    font-size: 11px;
+    padding: 14px 20px;
+    font-size: 12px;
   }
 
   /* KPI Grid: crisp 2x3 on phone */
@@ -2312,8 +2322,8 @@ body {
   }
 
   .media-stage-box {
-    height: clamp(140px, 23vh, 185px);
-    padding: 8px;
+    height: clamp(190px, 28vh, 250px);
+    padding: 10px;
   }
 
   .media-showcase-foot {
@@ -2381,16 +2391,16 @@ body {
     height: 24px;
   }
 
-  /* Member Dossier: compact card + 2x3 grid fits one phone screen */
+  /* Member Dossier: balanced centered card filling phone nicely */
   .dossier-card {
     grid-template-columns: 1fr;
-    padding: 18px 14px;
-    gap: 16px;
+    padding: 26px 18px;
+    gap: 22px;
   }
 
   .dossier-orbit {
-    width: 140px;
-    height: 140px;
+    width: 150px;
+    height: 150px;
     right: -46px;
     top: -46px;
   }
@@ -2401,32 +2411,32 @@ body {
   }
 
   .dossier-name {
-    font-size: clamp(22px, 7vw, 32px);
+    font-size: clamp(24px, 7.5vw, 34px);
     word-break: break-word;
   }
 
   .dossier-nick {
-    margin-top: 10px;
-    padding: 8px 12px;
-    font-size: clamp(12px, 3.8vw, 16px);
+    margin-top: 12px;
+    padding: 10px 14px;
+    font-size: clamp(13px, 4vw, 17px);
   }
 
   .dossier-specs {
     grid-template-columns: repeat(2, 1fr);
-    gap: 7px;
+    gap: 10px;
   }
 
   .dspec {
-    padding: 10px 10px;
+    padding: 14px 12px;
   }
 
   .dspec .dl {
     font-size: 8px;
-    margin-bottom: 4px;
+    margin-bottom: 5px;
   }
 
   .dspec .dv {
-    font-size: 13px;
+    font-size: 14px;
   }
 
   .ce-inline {

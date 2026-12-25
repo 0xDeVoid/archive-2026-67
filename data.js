@@ -583,7 +583,7 @@ window.WRAPPED_DATA = {
       "repliesReceived": 594,
       "reactionsReceived": 238,
       "maxSilenceDays": 18.5,
-      "topWord": "take",
+      "topWord": "блять",
       "topEmoji": "📌",
       "topBuddy": "леруа м3рлен",
       "topReaction": {

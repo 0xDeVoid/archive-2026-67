@@ -2307,15 +2307,37 @@ body {
   }
 
   .duo-pair {
-    font-size: clamp(12px, 3.6vw, 19px);
-    gap: 8px;
-    flex-wrap: nowrap;
-    white-space: nowrap;
+    flex-direction: column;
+    align-items: flex-start;
+    font-size: clamp(20px, 6.2vw, 28px);
+    gap: 10px;
+    white-space: normal;
   }
 
   .duo-link {
-    width: 28px;
+    width: 18px;
+    height: 36px;
+    margin-left: 8px;
     flex-shrink: 0;
+  }
+
+  .duo-link-line {
+    width: 1px;
+    height: 100%;
+    background: rgba(215, 25, 33, 0.45);
+  }
+
+  .duo-link-line::after {
+    top: 0;
+    left: -1px;
+    width: 3px;
+    height: 14px;
+    animation: signalPingV 1.6s ease-in-out infinite alternate;
+  }
+
+  @keyframes signalPingV {
+    0% { top: 0; }
+    100% { top: calc(100% - 14px); }
   }
 
   .spec-big {
